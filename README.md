@@ -22,6 +22,10 @@ An independent frontend practice project presenting a web development learning p
 
 ## Project Purpose
 
+## Preview
+
+![NetLinks Academy](netlinks-academy-preview.png)
+
 This project was independently developed as a frontend development practice project to improve my skills in website structure, styling, responsive design and JavaScript interactions.
 
 ## Author
